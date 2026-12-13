@@ -185,11 +185,16 @@ class TeachingSyllabusTest(unittest.TestCase):
         for n, (label, _) in zip(numbers, notes):
             self.assertRegex(label, rf"^Lecture {n} — .+")
 
+    def test_course_intro_identifies_the_companion_page_and_ta(self) -> None:
+        intro = self.visible_text.split("Lecture notes", 1)[0]
+        self.assertIn("companion page for MIT’s Fall 2026 course 6.S980 (Quantum Error Correction)", intro)
+        self.assertIn("John Blue was the teaching assistant", intro)
+
     def test_lecture_notes_disclose_how_they_were_prepared_before_first_link(self) -> None:
         self.assertIn("Lecture notes", self.visible_text)
         intro, separator, _ = self.visible_text.split("Lecture notes", 1)[1].partition("Lecture 1 —")
         self.assertTrue(separator)
-        for phrase in ("ChatGPT", "transcripts", "lecture recordings", "reviewed and edited"):
+        for phrase in ("I used ChatGPT", "audio transcripts of my lectures", "I then reviewed and edited"):
             self.assertIn(phrase, intro)
 
     def test_major_sections_and_all_weeks_are_present(self) -> None:
