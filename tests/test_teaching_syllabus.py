@@ -174,6 +174,24 @@ class TeachingSyllabusTest(unittest.TestCase):
             with self.subTest(reference=reference):
                 self.assertTrue((ROOT / reference).is_file())
 
+    def test_lecture_notes_link_to_the_available_pdfs_in_order(self) -> None:
+        notes = [(label, href) for label, href in self.anchor_pairs
+                 if href.startswith("data/6.s980/")]
+        numbers = [*range(1, 15), *range(16, 22)]
+        self.assertEqual(
+            [f"data/6.s980/week{(n + 1) // 2:02}_lecture{n:02}.pdf" for n in numbers],
+            [href for _, href in notes],
+        )
+        for n, (label, _) in zip(numbers, notes):
+            self.assertRegex(label, rf"^Lecture {n} — .+")
+
+    def test_lecture_notes_disclose_how_they_were_prepared_before_first_link(self) -> None:
+        self.assertIn("Lecture notes", self.visible_text)
+        intro, separator, _ = self.visible_text.split("Lecture notes", 1)[1].partition("Lecture 1 —")
+        self.assertTrue(separator)
+        for phrase in ("ChatGPT", "transcripts", "lecture recordings", "reviewed and edited"):
+            self.assertIn(phrase, intro)
+
     def test_major_sections_and_all_weeks_are_present(self) -> None:
         sections = [
             "Course goals", "Intended audience", "Prerequisites (draft)",
