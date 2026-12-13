@@ -187,7 +187,7 @@ class TeachingSyllabusTest(unittest.TestCase):
 
     def test_ta_credit_appears_in_the_syllabus_instead_of_the_intro(self) -> None:
         intro = self.visible_text.split("Lecture notes", 1)[0]
-        self.assertIn("companion page for MIT’s Fall 2026 course 6.S980 (Quantum Error Correction)", intro)
+        self.assertIn("This page is for MIT’s Fall 2026 course 6.S980 (Quantum Error Correction).", intro)
         self.assertNotIn("John Blue", intro)
         syllabus = self.visible_text.partition("QEC Course Syllabus")[2]
         self.assertIn("John Blue was the teaching assistant", syllabus)
