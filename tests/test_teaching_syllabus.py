@@ -198,7 +198,7 @@ class TeachingSyllabusTest(unittest.TestCase):
         self.assertTrue(separator)
         for phrase in ("I used ChatGPT", "audio transcripts of my lectures", "I then reviewed and edited"):
             self.assertIn(phrase, intro)
-        self.assertIn("please cite them", intro)
+        self.assertIn("Please reference these notes if you decide to make use of them.", intro)
         self.assertIn("feedback and corrections", intro)
 
     def test_major_sections_and_all_weeks_are_present(self) -> None:
