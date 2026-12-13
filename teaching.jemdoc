@@ -2,10 +2,35 @@
 = Teaching
 
 ~~~
-I am planning to teach [https://www.eecs.mit.edu/academics/subject-updates/subject-updates-fall-2026/\#6_S980 6.S980], a course on quantum error correction, in Fall 2026. Lectures meet Thursdays and Fridays from 1:00 to 2:30 p.m. in room 24-115. Here is a tentative course description. If you have suggestions for the course structure or topics to cover, please let me know!
+I taught [https://www.eecs.mit.edu/academics/subject-updates/subject-updates-fall-2026/\#6_S980 6.S980] (Quantum Error Correction) at MIT in Fall 2026.
 ~~~
 
 Develops the theory and practice of quantum error correction (QEC) and fault-tolerant quantum computation, with emphasis on recent developments. Begins with stabilizer codes and the Knill-Laflamme error-correction conditions, then outlines the full fault tolerance stack with surface codes, including lattice surgery, transversal gates, non-Clifford gates, and decoding. The second half of the course introduces high-rate quantum low-density parity-check codes and recent progress in logical gate design, concluding with examples of end-to-end fault-tolerant architecture design with resource estimation. Students simulate and benchmark QEC circuits, critique recent literature, and complete a research-style final project. Designed to introduce students to frontiers of QEC developments.
+
+== Lecture notes (PDFs)
+
+We used ChatGPT to generate these notes from transcripts of the lecture recordings. The teaching staff then reviewed and edited the notes.
+
+- [data/6.s980/week01_lecture01.pdf Lecture 1 — Why Quantum Error Correction?]
+- [data/6.s980/week01_lecture02.pdf Lecture 2 — Classical Codes, Stabilizers, and CSS Codes]
+- [data/6.s980/week02_lecture03.pdf Lecture 3 — Recovery Conditions, Code Distance, and Stabilizer Dynamics]
+- [data/6.s980/week02_lecture04.pdf Lecture 4 — The Clifford Hierarchy, Gate Teleportation, and Stabilizer Simulation]
+- [data/6.s980/week03_lecture05.pdf Lecture 5 — Toric and Surface Codes in Space and Time]
+- [data/6.s980/week03_lecture06.pdf Lecture 6 — Syndrome-Extraction Faults and the Decoding Problem]
+- [data/6.s980/week04_lecture07.pdf Lecture 7 — Decoding on Detector Graphs: Union-Find and Matching]
+- [data/6.s980/week04_lecture08.pdf Lecture 8 — Belief Propagation, Hierarchical Decoding, and QEC Performance Experiments]
+- [data/6.s980/week05_lecture09.pdf Lecture 9 — Lattice Surgery, Transversal Gates, and Correlated Decoding]
+- [data/6.s980/week05_lecture10.pdf Lecture 10 — Decoding Reliable Logical Products, Eastin–Knill, and Magic-State Distillation]
+- [data/6.s980/week06_lecture11.pdf Lecture 11 — Phase Polynomials, Distillation Codes, and State Injection]
+- [data/6.s980/week06_lecture12.pdf Lecture 12 — Magic-State Cultivation, Classical LDPC Codes, and Code Bounds]
+- [data/6.s980/week07_lecture13.pdf Lecture 13 — Thresholds for Quantum LDPC Codes and the Hypergraph Product]
+- [data/6.s980/week07_lecture14.pdf Lecture 14 — Lifted Products, Bicycle Codes, and Code Design]
+- [data/6.s980/week08_lecture16.pdf Lecture 16 — Logical Measurements by Graph Surgery]
+- [data/6.s980/week09_lecture17.pdf Lecture 17 — Surgery Constructions and the Arithmetic of Factoring]
+- [data/6.s980/week09_lecture18.pdf Lecture 18 — Adders, Feed-Forward, and the Factoring Layout]
+- [data/6.s980/week10_lecture19.pdf Lecture 19 — Magic-State Factories and Factoring Architectures]
+- [data/6.s980/week10_lecture20.pdf Lecture 20 — LDPC Architectures and Superconducting Hardware]
+- [data/6.s980/week11_lecture21.pdf Lecture 21 — Superconducting and Neutral-Atom Quantum Processors]
 
 == QEC Course Syllabus (Working Draft)
 
